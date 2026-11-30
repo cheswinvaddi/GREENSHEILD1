@@ -1,0 +1,21 @@
+# Python 3.12 geospatial runtime. Pins keep the preprocessing environment repeatable.
+numpy==2.2.6
+rasterio==1.4.3
+geopandas==1.1.1
+shapely==2.1.1
+pyproj==3.7.2
+matplotlib==3.10.3
+scikit-learn==1.7.2
+
+# Rasterio supplies the GDAL runtime used by this project. A separate GDAL
+# Python binding is intentionally omitted to avoid a GDAL ABI mismatch.
+
+# Read-only FastAPI backend and API test client.
+fastapi>=0.115,<1.0
+pydantic>=2.7,<3.0
+uvicorn>=0.30,<1.0
+httpx>=0.27,<1.0
+SQLAlchemy>=2.0,<2.1
+GeoAlchemy2>=0.15,<1.0
+alembic>=1.13,<2.0
+psycopg[binary]>=3.2,<4.0

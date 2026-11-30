@@ -1,0 +1,64 @@
+{
+  "generated_utc": "2026-11-30T10:44:01.175193+00:00",
+  "sentinel_acquisition_date": "2025-05-07",
+  "sentinel_product": "S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE",
+  "crs": "EPSG:32644",
+  "resolution_m": [
+    20.0,
+    20.0
+  ],
+  "dimensions": [
+    2024,
+    1492
+  ],
+  "feature_names": [
+    "B02_reflectance",
+    "B03_reflectance",
+    "B04_reflectance",
+    "B08_reflectance",
+    "B11_reflectance",
+    "NDVI",
+    "NDBI",
+    "NDWI"
+  ],
+  "feature_valid_pixels": 1473802,
+  "worldcover_label_pixels": 1523715,
+  "worldcover_reference_year": 2021,
+  "reference_image_year_gap": 4,
+  "class_names": {
+    "1": "Built-up",
+    "2": "Vegetation",
+    "3": "Water",
+    "4": "Bare land",
+    "5": "Agricultural land"
+  },
+  "worldcover_class_mapping": {
+    "Built-up": [
+      50
+    ],
+    "Vegetation": [
+      10,
+      20,
+      30,
+      90,
+      95,
+      100
+    ],
+    "Water": [
+      80
+    ],
+    "Bare land": [
+      60
+    ],
+    "Agricultural land": [
+      40
+    ]
+  },
+  "worldcover_resampling": "nearest neighbor from 10 m EPSG:4326 to the 20 m Sentinel grid",
+  "limitations": [
+    "WorldCover 2021 labels predate Sentinel-2 2025 features by four years.",
+    "Land-cover changes during the interval can cause label disagreement.",
+    "ESA WorldCover classes 60 and 40 are broad bare/sparse-vegetation and cropland categories.",
+    "The 2021 map is a reference product, not contemporaneous ground truth."
+  ]
+}

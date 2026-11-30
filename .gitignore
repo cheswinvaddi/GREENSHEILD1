@@ -1,0 +1,50 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data products and large satellite imagery
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.vrt
+*.jp2
+*.tar
+*.zip
+*.mbtiles
+*.pbf
+*.PBF
+*.joblib
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

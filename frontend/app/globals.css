@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f5f8f6;
+  --foreground: #14251e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-pill::before {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 9999px;
+  background: currentColor;
+  content: "";
+}
+
+.status-online {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-neutral {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.status-error {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.leaflet-container {
+  z-index: 0;
+  font-family: inherit;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+}
+
+.map-status {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  z-index: 1000;
+  max-width: min(90%, 34rem);
+  transform: translateX(-50%);
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.75rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+}
+
+.map-status-muted {
+  background: rgba(255, 255, 255, 0.94);
+  color: #475569;
+}
+
+.map-status-error {
+  background: #fff1f2;
+  color: #9f1239;
+}

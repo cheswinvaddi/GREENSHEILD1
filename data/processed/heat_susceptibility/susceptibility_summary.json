@@ -1,0 +1,423 @@
+{
+  "generated_utc": "2026-11-30T16:39:30.845969+05:30",
+  "study_area": "Greater Hyderabad Municipal Corporation, Telangana, India",
+  "interpretation": "exploratory environmental surface heat susceptibility; not a human heat-risk prediction model",
+  "ground_truth_validation": false,
+  "analysis_grid": {
+    "crs": "EPSG:32644",
+    "transform": [
+      30.0,
+      0.0,
+      206835.0,
+      0.0,
+      -30.0,
+      1943475.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "width": 1350,
+    "height": 995,
+    "resolution_m": [
+      30.0,
+      30.0
+    ],
+    "ghmc_pixel_centers": 677221,
+    "pixel_area_km2": 0.0009
+  },
+  "ghmc_polygon_area_km2": 609.4830951889672,
+  "valid_pixels": 634167,
+  "valid_area_km2": 570.7503,
+  "valid_percent_of_ghmc_pixel_centers": 93.64254800131715,
+  "valid_percent_of_ghmc_polygon_area": 93.64497629307368,
+  "score_statistics": {
+    "min": 0.017032820731401443,
+    "max": 0.9799765348434448,
+    "mean": 0.5242226545611104,
+    "median": 0.5361574292182922,
+    "p05": 0.22057217657566072,
+    "p95": 0.7762535035610199
+  },
+  "class_area": [
+    {
+      "class_id": 1,
+      "class_name": "Very Low",
+      "pixel_count": 21133,
+      "area_km2": 19.0197,
+      "percent_of_assessed_area": 3.332402979026029,
+      "percent_of_ghmc_polygon_area": 3.120627979698606
+    },
+    {
+      "class_id": 2,
+      "class_name": "Low",
+      "pixel_count": 111781,
+      "area_km2": 100.60289999999999,
+      "percent_of_assessed_area": 17.626429631311627,
+      "percent_of_ghmc_polygon_area": 16.506265849557085
+    },
+    {
+      "class_id": 3,
+      "class_name": "Moderate",
+      "pixel_count": 293017,
+      "area_km2": 263.7153,
+      "percent_of_assessed_area": 46.20502170563905,
+      "percent_of_ghmc_polygon_area": 43.26868162245523
+    },
+    {
+      "class_id": 4,
+      "class_name": "High",
+      "pixel_count": 188453,
+      "area_km2": 169.6077,
+      "percent_of_assessed_area": 29.716620385482056,
+      "percent_of_ghmc_polygon_area": 27.82812211508737
+    },
+    {
+      "class_id": 5,
+      "class_name": "Very High",
+      "pixel_count": 19783,
+      "area_km2": 17.8047,
+      "percent_of_assessed_area": 3.119525298541236,
+      "percent_of_ghmc_polygon_area": 2.921278726275376
+    }
+  ],
+  "class_thresholds": {
+    "1": {
+      "label": "Very Low",
+      "lower_inclusive": 0.0,
+      "upper": 0.2,
+      "upper_inclusive": false
+    },
+    "2": {
+      "label": "Low",
+      "lower_inclusive": 0.2,
+      "upper": 0.4,
+      "upper_inclusive": false
+    },
+    "3": {
+      "label": "Moderate",
+      "lower_inclusive": 0.4,
+      "upper": 0.6,
+      "upper_inclusive": false
+    },
+    "4": {
+      "label": "High",
+      "lower_inclusive": 0.6,
+      "upper": 0.8,
+      "upper_inclusive": false
+    },
+    "5": {
+      "label": "Very High",
+      "lower_inclusive": 0.8,
+      "upper": 1.0,
+      "upper_inclusive": true
+    }
+  },
+  "weights": {
+    "lst_percentile": 0.35,
+    "low_ndvi": 0.2,
+    "ndbi": 0.15,
+    "low_ndwi": 0.1,
+    "land_cover": 0.1,
+    "hotspot_frequency": 0.1
+  },
+  "land_cover_scores": {
+    "Built-up": 1.0,
+    "Vegetation": 0.2,
+    "Water": 0.0,
+    "Bare land": 0.8,
+    "Agricultural land": 0.4
+  },
+  "normalization": {
+    "continuous_sentinel_indices": "percentile min-max from p2 to p98, clipped to [0,1]",
+    "lst": "mean of per-scene within-GHMC empirical percentile ranks; requires at least 3 of 4 dates",
+    "hotspot_frequency": "count / 4",
+    "land_cover": "ordinal score by predicted class"
+  },
+  "landsat_scenes": [
+    {
+      "date": "2025-04-14",
+      "path": "data/processed/landsat/lst/LC08_L2SP_144048_20250414_20250424_02_T1_LST_C.tif",
+      "valid_pixels": 676456,
+      "valid_mean_c": 42.67583084106445,
+      "valid_min_c": 28.980712890625,
+      "valid_max_c": 54.738922119140625
+    },
+    {
+      "date": "2025-04-22",
+      "path": "data/processed/landsat/lst/LC09_L2SP_144048_20250422_20250423_02_T1_LST_C.tif",
+      "valid_pixels": 676254,
+      "valid_mean_c": 41.72234344482422,
+      "valid_min_c": 29.554962158203125,
+      "valid_max_c": 51.942962646484375
+    },
+    {
+      "date": "2025-04-30",
+      "path": "data/processed/landsat/lst/LC08_L2SP_144048_20250430_20250508_02_T1_LST_C.tif",
+      "valid_pixels": 676079,
+      "valid_mean_c": 42.416988372802734,
+      "valid_min_c": 30.508575439453125,
+      "valid_max_c": 54.239898681640625
+    },
+    {
+      "date": "2025-05-08",
+      "path": "data/processed/landsat/lst/LC09_L2SP_144048_20250508_20250513_02_T1_LST_C.tif",
+      "valid_pixels": 656165,
+      "valid_mean_c": 40.88620376586914,
+      "valid_min_c": 29.267852783203125,
+      "valid_max_c": 51.710540771484375
+    }
+  ],
+  "component_statistics": {
+    "lst_percentile": {
+      "path": [
+        "data/processed/landsat/lst/LC08_L2SP_144048_20250414_20250424_02_T1_LST_C.tif",
+        "data/processed/landsat/lst/LC09_L2SP_144048_20250422_20250423_02_T1_LST_C.tif",
+        "data/processed/landsat/lst/LC08_L2SP_144048_20250430_20250508_02_T1_LST_C.tif",
+        "data/processed/landsat/lst/LC09_L2SP_144048_20250508_20250513_02_T1_LST_C.tif"
+      ],
+      "acquisition_dates": [
+        "2025-04-14",
+        "2025-04-22",
+        "2025-04-30",
+        "2025-05-08"
+      ],
+      "normalization": "per-scene empirical percentile rank; mean of valid ranks",
+      "minimum_valid_dates": 3,
+      "valid_pixels_after_alignment": 675921,
+      "mean_score_on_overlay_mask": 0.49921139940772896,
+      "min_score_on_overlay_mask": 0.0003578528994694352,
+      "max_score_on_overlay_mask": 0.9999330043792725
+    },
+    "low_ndvi": {
+      "path": "data/processed/sentinel/ndvi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDVI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 654345,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": 0.007943218089640144,
+      "upper_value": 0.8538215708732605,
+      "valid_pixels": 654345,
+      "mean_score_on_overlay_mask": 0.6460337990166417,
+      "min_score_on_overlay_mask": 0.0,
+      "max_score_on_overlay_mask": 1.0
+    },
+    "ndbi": {
+      "path": "data/processed/sentinel/ndbi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDBI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 657782,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": -0.28370132148265836,
+      "upper_value": 0.18415398180484774,
+      "valid_pixels": 657782,
+      "mean_score_on_overlay_mask": 0.6454478983045561,
+      "min_score_on_overlay_mask": 0.0,
+      "max_score_on_overlay_mask": 1.0
+    },
+    "low_ndwi": {
+      "path": "data/processed/sentinel/ndwi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDWI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 657355,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": -0.813362205028534,
+      "upper_value": -0.051635121256112596,
+      "valid_pixels": 657355,
+      "mean_score_on_overlay_mask": 0.4064004070162852,
+      "min_score_on_overlay_mask": 0.0,
+      "max_score_on_overlay_mask": 1.0
+    },
+    "land_cover": {
+      "path": "data/processed/land_cover/land_cover_2025-05-07.tif",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "class_scores": {
+        "Built-up": 1.0,
+        "Vegetation": 0.2,
+        "Water": 0.0,
+        "Bare land": 0.8,
+        "Agricultural land": 0.4
+      },
+      "resampling_to_analysis_grid": "nearest",
+      "valid_pixels_after_alignment": 654235,
+      "mean_score_on_overlay_mask": 0.7062306964589421,
+      "min_score_on_overlay_mask": 0.0,
+      "max_score_on_overlay_mask": 1.0
+    },
+    "hotspot_frequency": {
+      "path": "data/processed/urban_heat/hotspot_persistence_frequency.tif",
+      "source_resolution_m": [
+        30.0,
+        30.0
+      ],
+      "frequency_values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "normalization": "frequency / 4",
+      "valid_pixels": 654883,
+      "mean_score_on_overlay_mask": 0.12211609875632129,
+      "valid_pixels_after_alignment": 654883,
+      "min_score_on_overlay_mask": 0.0,
+      "max_score_on_overlay_mask": 1.0
+    }
+  },
+  "sentinel_indices": {
+    "NDVI": {
+      "path": "data/processed/sentinel/ndvi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDVI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 654345,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": 0.007943218089640144,
+      "upper_value": 0.8538215708732605,
+      "valid_pixels": 654345,
+      "mean_score_on_overlay_mask": 0.646033763885498
+    },
+    "NDBI": {
+      "path": "data/processed/sentinel/ndbi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDBI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 657782,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": -0.28370132148265836,
+      "upper_value": 0.18415398180484774,
+      "valid_pixels": 657782,
+      "mean_score_on_overlay_mask": 0.6454477906227112
+    },
+    "NDWI": {
+      "path": "data/processed/sentinel/ndwi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDWI.tif",
+      "acquisition_date": "2025-05-07",
+      "source_crs": "EPSG:32644",
+      "source_resolution_m": [
+        20.0,
+        20.0
+      ],
+      "source_dimensions": [
+        1492,
+        2024
+      ],
+      "resampling_to_analysis_grid": "bilinear",
+      "valid_pixels_after_alignment": 657355,
+      "lower_percentile": 2.0,
+      "upper_percentile": 98.0,
+      "lower_value": -0.813362205028534,
+      "upper_value": -0.051635121256112596,
+      "valid_pixels": 657355,
+      "mean_score_on_overlay_mask": 0.4064004421234131
+    }
+  },
+  "persistent_hotspot_frequency": {
+    "path": "data/processed/urban_heat/hotspot_persistence_frequency.tif",
+    "source_resolution_m": [
+      30.0,
+      30.0
+    ],
+    "frequency_values": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "normalization": "frequency / 4",
+    "valid_pixels": 654883,
+    "mean_score_on_overlay_mask": 0.1221160963177681,
+    "valid_pixels_after_alignment": 654883
+  },
+  "phase5_precision": {
+    "Built-up": 0.938628,
+    "Vegetation": 0.741854,
+    "Water": 0.631467,
+    "Bare land": 0.065914,
+    "Agricultural land": 0.213444
+  },
+  "ward_boundaries": {
+    "path": "data/raw/boundaries/ghmc-wards.geojson",
+    "source_crs": "EPSG:4326",
+    "ward_count": 145,
+    "ward_coverage_area_km2": 549.8706755202643,
+    "ghmc_polygon_area_km2": 609.4830951889672,
+    "ward_area_coverage_percent_of_ghmc": 90.21918406937597,
+    "ghmc_area_without_ward_polygon_km2": 59.61241966870319,
+    "overlap_area_m2": 5.960464477539062e-07,
+    "source_feature_timestamp_range": {
+      "earliest": "2017-12-29T18:24:33+00:00",
+      "latest": "2018-01-03T13:15:24+00:00"
+    }
+  },
+  "ward_summary_count": 145,
+  "output_paths": {
+    "score_raster": "data/processed/heat_susceptibility/susceptibility_score.tif",
+    "class_raster": "data/processed/heat_susceptibility/susceptibility_class.tif",
+    "components_raster": "data/processed/heat_susceptibility/susceptibility_components.tif",
+    "class_area_csv": "data/processed/heat_susceptibility/susceptibility_area_summary.csv",
+    "ward_summary_csv": "data/processed/heat_susceptibility/ward_susceptibility_summary.csv"
+  },
+  "validation": {
+    "valid_pixels": 634167,
+    "georeferenced_rasters": 3,
+    "maps": 3,
+    "ward_rows": 145,
+    "valid_area_km2": 570.7503
+  }
+}

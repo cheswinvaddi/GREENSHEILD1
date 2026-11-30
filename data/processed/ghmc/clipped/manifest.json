@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-11-30T10:24:16.389385+00:00",
+  "crs": "EPSG:32644",
+  "clip_boundary": "data/raw/boundaries/ghmc-area.geojson",
+  "pixel_inclusion": "pixel center inside GHMC polygon",
+  "date_policy": "each acquisition is a separate output; no temporal compositing",
+  "sentinel_resampling": "10 m B02/B03/B04/B08 reflectance averaged to the native 20 m B11/SCL grid",
+  "outputs": [
+    "data/processed/landsat/lst/LC08_L2SP_144048_20250414_20250424_02_T1_LST_C.tif",
+    "data/processed/landsat/surface_reflectance/LC08_L2SP_144048_20250414_20250424_02_T1_surface_reflectance.tif",
+    "data/processed/landsat/lst/LC08_L2SP_144048_20250430_20250508_02_T1_LST_C.tif",
+    "data/processed/landsat/surface_reflectance/LC08_L2SP_144048_20250430_20250508_02_T1_surface_reflectance.tif",
+    "data/processed/landsat/lst/LC09_L2SP_144048_20250422_20250423_02_T1_LST_C.tif",
+    "data/processed/landsat/surface_reflectance/LC09_L2SP_144048_20250422_20250423_02_T1_surface_reflectance.tif",
+    "data/processed/landsat/lst/LC09_L2SP_144048_20250508_20250513_02_T1_LST_C.tif",
+    "data/processed/landsat/surface_reflectance/LC09_L2SP_144048_20250508_20250513_02_T1_surface_reflectance.tif",
+    "data/processed/sentinel/ndvi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDVI.tif",
+    "data/processed/sentinel/ndbi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDBI.tif",
+    "data/processed/sentinel/ndwi/S2B_MSIL2A_20250507T050659_N0511_R019_T44QKE_20250507T074549.SAFE_NDWI.tif"
+  ]
+}

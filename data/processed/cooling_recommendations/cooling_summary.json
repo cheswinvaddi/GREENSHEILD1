@@ -1,0 +1,144 @@
+{
+  "generated_utc": "2026-11-30T16:49:29.881303+05:30",
+  "study_area": "Greater Hyderabad Municipal Corporation, Telangana, India",
+  "interpretation": "rule-based cooling intervention screening; not confirmed site availability, engineering suitability, or guaranteed cooling benefit",
+  "ground_truth_validated": false,
+  "human_heat_risk_model": false,
+  "input_dates": {
+    "sentinel_indices_and_land_cover": "2025-05-07",
+    "landsat_hotspot_period_start": "2025-04-14",
+    "landsat_hotspot_period_end": "2025-05-08",
+    "landsat_observation_count": 4
+  },
+  "grid": {
+    "crs": "EPSG:32644",
+    "resolution_m": [
+      30.0,
+      30.0
+    ],
+    "width": 1350,
+    "height": 995,
+    "pixel_area_km2": 0.0009
+  },
+  "ghmc_area_km2": 609.4830951889672,
+  "valid_pixels": 634167,
+  "valid_area_km2": 570.7503,
+  "valid_percent_of_ghmc_pixel_centers": 93.64254800131715,
+  "high_or_very_high_area_km2": 187.4124,
+  "high_or_very_high_percent": 32.836145684023286,
+  "persistent_heat_focus_area_km2": 80.1234,
+  "built_up_area_km2": 277.3764,
+  "vegetation_area_km2": 125.9721,
+  "low_vegetation_area_km2": 334.2861,
+  "ward_count": 145,
+  "ward_boundary_coverage_percent": 90.21918406937596,
+  "ghmc_area_without_ward_polygon_km2": 59.612419668702955,
+  "priority_area": {
+    "P1 \u2014 highest screening priority": {
+      "pixel_count": 11381,
+      "area_km2": 10.2429,
+      "percent_of_valid_assessed_area": 1.7946376900721732
+    },
+    "P2 \u2014 elevated screening priority": {
+      "pixel_count": 5596,
+      "area_km2": 5.0363999999999995,
+      "percent_of_valid_assessed_area": 0.882417407402151
+    },
+    "P3 \u2014 further assessment": {
+      "pixel_count": 20712,
+      "area_km2": 18.6408,
+      "percent_of_valid_assessed_area": 3.2660166801489194
+    }
+  },
+  "interventions": [
+    {
+      "intervention": "Tree plantation",
+      "intervention_type": "tree_plantation",
+      "screened_pixel_count": 36647,
+      "screened_area_km2": 32.9823,
+      "feature_count": 129,
+      "ward_count": 128,
+      "area_is_estimated_treatable_area": false
+    },
+    {
+      "intervention": "Green corridors",
+      "intervention_type": "green_corridor",
+      "screened_pixel_count": 35931,
+      "screened_area_km2": 32.3379,
+      "feature_count": 129,
+      "ward_count": 128,
+      "area_is_estimated_treatable_area": false
+    },
+    {
+      "intervention": "Permeable surfaces",
+      "intervention_type": "permeable_surfaces",
+      "screened_pixel_count": 21,
+      "screened_area_km2": 0.0189,
+      "feature_count": 16,
+      "ward_count": 15,
+      "area_is_estimated_treatable_area": false
+    },
+    {
+      "intervention": "Waterbody conservation",
+      "intervention_type": "waterbody_conservation",
+      "screened_pixel_count": 1021,
+      "screened_area_km2": 0.9188999999999999,
+      "feature_count": 40,
+      "ward_count": 39,
+      "area_is_estimated_treatable_area": false
+    },
+    {
+      "intervention": "Urban parks",
+      "intervention_type": "urban_parks",
+      "screened_pixel_count": 36647,
+      "screened_area_km2": 32.9823,
+      "feature_count": 128,
+      "ward_count": 128,
+      "area_is_estimated_treatable_area": false,
+      "geometry_is_site_specific": false
+    },
+    {
+      "intervention": "Green roofs",
+      "intervention_type": "green_roofs",
+      "screened_pixel_count": 35100,
+      "screened_area_km2": 31.59,
+      "feature_count": 127,
+      "ward_count": 127,
+      "area_is_estimated_treatable_area": false,
+      "geometry_is_site_specific": false
+    },
+    {
+      "intervention": "Cool roofs",
+      "intervention_type": "cool_roofs",
+      "screened_pixel_count": 35100,
+      "screened_area_km2": 31.59,
+      "feature_count": 127,
+      "ward_count": 127,
+      "area_is_estimated_treatable_area": false,
+      "geometry_is_site_specific": false
+    }
+  ],
+  "screening_rules": {
+    "required_susceptibility_categories": [
+      "High",
+      "Very High"
+    ],
+    "minimum_hotspot_frequency": 2,
+    "hotspot_observation_count": 4,
+    "low_vegetation_risk_score_minimum": 0.65,
+    "high_ndbi_risk_score_minimum": 0.65,
+    "low_ndwi_risk_score_minimum": 0.65,
+    "water_ndwi_risk_score_maximum": 0.35,
+    "proximity_distance_m": 300.0,
+    "priority_1_minimum_share": 0.5,
+    "priority_2_minimum_share": 0.5
+  },
+  "area_semantics": "screened raster area is a rule-matching evidence footprint, not confirmed available or treatable intervention area; estimated intervention area is null",
+  "output_paths": {
+    "geojson": "data/processed/cooling_recommendations/cooling_recommendations.geojson",
+    "ward_csv": "data/processed/cooling_recommendations/ward_recommendations.csv",
+    "dashboard": "data/processed/cooling_recommendations/cooling_dashboard.json",
+    "priority_raster": "data/processed/cooling_recommendations/intervention_priority.tif",
+    "priority_map": "data/processed/visualizations/intervention_priority_map.png"
+  }
+}

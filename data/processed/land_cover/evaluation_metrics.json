@@ -1,0 +1,146 @@
+{
+  "validation_type": "spatially held-out reference-label agreement",
+  "reference_dataset": "ESA WorldCover 10 m 2021 v200",
+  "reference_year": 2021,
+  "feature_acquisition": "Sentinel-2B L2A 2025-05-07",
+  "temporal_offset_years": 4,
+  "validation_pixels": 379857,
+  "validation_blocks": 188,
+  "overall_accuracy_against_reference": 0.6569024659279676,
+  "balanced_accuracy_against_reference": 0.6705642666642921,
+  "macro_f1_against_reference": 0.521942864479619,
+  "weighted_f1_against_reference": 0.7204361393498129,
+  "cohen_kappa_against_reference": 0.4490598272299461,
+  "class_metrics": {
+    "Built-up": {
+      "precision": 0.9386277375507777,
+      "recall": 0.7004694485223983,
+      "f1-score": 0.8022465772943705,
+      "support": 241134.0
+    },
+    "Vegetation": {
+      "precision": 0.7418539390987732,
+      "recall": 0.5680393514818959,
+      "f1-score": 0.6434145948990264,
+      "support": 112626.0
+    },
+    "Water": {
+      "precision": 0.6314673452078032,
+      "recall": 0.8547646383467279,
+      "f1-score": 0.7263414634146341,
+      "support": 1742.0
+    },
+    "Bare land": {
+      "precision": 0.06591427542322008,
+      "recall": 0.5987846681209099,
+      "f1-score": 0.11875589066918002,
+      "support": 6418.0
+    },
+    "Agricultural land": {
+      "precision": 0.2134435074612787,
+      "recall": 0.6307632268495289,
+      "f1-score": 0.3189557961208841,
+      "support": 17937.0
+    },
+    "accuracy": 0.6569024659279676,
+    "macro avg": {
+      "precision": 0.5182613609483706,
+      "recall": 0.6705642666642921,
+      "f1-score": 0.521942864479619,
+      "support": 379857.0
+    },
+    "weighted avg": {
+      "precision": 0.8298878070954565,
+      "recall": 0.6569024659279676,
+      "f1-score": 0.7204361393498129,
+      "support": 379857.0
+    }
+  },
+  "confusion_matrix_reference_rows_prediction_columns": [
+    [
+      168907,
+      18806,
+      104,
+      42139,
+      11178
+    ],
+    [
+      8564,
+      63976,
+      512,
+      9748,
+      29826
+    ],
+    [
+      24,
+      32,
+      1489,
+      115,
+      82
+    ],
+    [
+      1585,
+      208,
+      175,
+      3843,
+      607
+    ],
+    [
+      871,
+      3216,
+      78,
+      2458,
+      11314
+    ]
+  ],
+  "class_order": {
+    "1": "Built-up",
+    "2": "Vegetation",
+    "3": "Water",
+    "4": "Bare land",
+    "5": "Agricultural land"
+  },
+  "interpretation": "Metrics use spatially disjoint holdout blocks, but the holdout labels come from the same 2021 ESA WorldCover map as training. They measure agreement with that reference, not independently surveyed ground-truth accuracy.",
+  "class_area_km2_and_percentages": {
+    "Built-up": {
+      "pixels": 712455,
+      "area_km2": 284.982,
+      "percent_of_classified_area": 48.34129686348641,
+      "percent_of_ghmc_polygon_area": 46.757982665892115
+    },
+    "Vegetation": {
+      "pixels": 324964,
+      "area_km2": 129.9856,
+      "percent_of_classified_area": 22.049366197087533,
+      "percent_of_ghmc_polygon_area": 21.32718709116922
+    },
+    "Water": {
+      "pixels": 15670,
+      "area_km2": 6.268000000000001,
+      "percent_of_classified_area": 1.0632364456012409,
+      "percent_of_ghmc_polygon_area": 1.028412444820416
+    },
+    "Bare land": {
+      "pixels": 231884,
+      "area_km2": 92.7536,
+      "percent_of_classified_area": 15.733728139872248,
+      "percent_of_ghmc_polygon_area": 15.218404043059177
+    },
+    "Agricultural land": {
+      "pixels": 188829,
+      "area_km2": 75.5316,
+      "percent_of_classified_area": 12.812372353952567,
+      "percent_of_ghmc_polygon_area": 12.392730921697147
+    }
+  },
+  "classified_pixels": 1473802,
+  "classified_area_km2": 589.5208,
+  "ghmc_polygon_area_km2_projected": 609.4830951889672,
+  "mapped_coverage_percent_of_ghmc_polygon": 96.72471716663807,
+  "raster": {
+    "path": "data/processed/land_cover/land_cover_2025-05-07.tif",
+    "crs": "EPSG:32644",
+    "resolution_m": 20,
+    "nodata": 0
+  }
+}

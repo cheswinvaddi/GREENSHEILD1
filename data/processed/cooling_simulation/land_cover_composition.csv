@@ -1,0 +1,76 @@
+scenario_id,intervention,requested_percent_of_eligible,class_code,land_cover_class,baseline_pixel_count,baseline_area_km2,baseline_percent_of_valid_area,proposed_pixel_count,proposed_area_km2,proposed_percent_of_valid_area,area_change_km2,percentage_point_change
+vegetation_increase_p5,Increase vegetation coverage,5.0,1,Built-up,308196,277.376400,48.598555,306363,275.726700,48.309515,-1.649700,-0.289041
+vegetation_increase_p5,Increase vegetation coverage,5.0,2,Vegetation,139969,125.972100,22.071316,141802,127.621800,22.360356,1.649700,0.289041
+vegetation_increase_p5,Increase vegetation coverage,5.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+vegetation_increase_p5,Increase vegetation coverage,5.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+vegetation_increase_p5,Increase vegetation coverage,5.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+vegetation_increase_p10,Increase vegetation coverage,10.0,1,Built-up,308196,277.376400,48.598555,304531,274.077900,48.020632,-3.298500,-0.577923
+vegetation_increase_p10,Increase vegetation coverage,10.0,2,Vegetation,139969,125.972100,22.071316,143634,129.270600,22.649239,3.298500,0.577923
+vegetation_increase_p10,Increase vegetation coverage,10.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+vegetation_increase_p10,Increase vegetation coverage,10.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+vegetation_increase_p10,Increase vegetation coverage,10.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+vegetation_increase_p20,Increase vegetation coverage,20.0,1,Built-up,308196,277.376400,48.598555,300866,270.779400,47.442708,-6.597000,-1.155847
+vegetation_increase_p20,Increase vegetation coverage,20.0,2,Vegetation,139969,125.972100,22.071316,147299,132.569100,23.227163,6.597000,1.155847
+vegetation_increase_p20,Increase vegetation coverage,20.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+vegetation_increase_p20,Increase vegetation coverage,20.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+vegetation_increase_p20,Increase vegetation coverage,20.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+builtup_to_green_space_p5,Convert built-up areas to green spaces,5.0,1,Built-up,308196,277.376400,48.598555,306124,275.511600,48.271827,-1.864800,-0.326728
+builtup_to_green_space_p5,Convert built-up areas to green spaces,5.0,2,Vegetation,139969,125.972100,22.071316,142041,127.836900,22.398043,1.864800,0.326728
+builtup_to_green_space_p5,Convert built-up areas to green spaces,5.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+builtup_to_green_space_p5,Convert built-up areas to green spaces,5.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+builtup_to_green_space_p5,Convert built-up areas to green spaces,5.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+builtup_to_green_space_p10,Convert built-up areas to green spaces,10.0,1,Built-up,308196,277.376400,48.598555,304052,273.646800,47.945100,-3.729600,-0.653456
+builtup_to_green_space_p10,Convert built-up areas to green spaces,10.0,2,Vegetation,139969,125.972100,22.071316,144113,129.701700,22.724771,3.729600,0.653456
+builtup_to_green_space_p10,Convert built-up areas to green spaces,10.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+builtup_to_green_space_p10,Convert built-up areas to green spaces,10.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+builtup_to_green_space_p10,Convert built-up areas to green spaces,10.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+builtup_to_green_space_p20,Convert built-up areas to green spaces,20.0,1,Built-up,308196,277.376400,48.598555,299909,269.918100,47.291802,-7.458300,-1.306754
+builtup_to_green_space_p20,Convert built-up areas to green spaces,20.0,2,Vegetation,139969,125.972100,22.071316,148256,133.430400,23.378069,7.458300,1.306754
+builtup_to_green_space_p20,Convert built-up areas to green spaces,20.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+builtup_to_green_space_p20,Convert built-up areas to green spaces,20.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+builtup_to_green_space_p20,Convert built-up areas to green spaces,20.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_roofs_p5,Introduce green roofs,5.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+green_roofs_p5,Introduce green roofs,5.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+green_roofs_p5,Introduce green roofs,5.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_roofs_p5,Introduce green roofs,5.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_roofs_p5,Introduce green roofs,5.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_roofs_p10,Introduce green roofs,10.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+green_roofs_p10,Introduce green roofs,10.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+green_roofs_p10,Introduce green roofs,10.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_roofs_p10,Introduce green roofs,10.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_roofs_p10,Introduce green roofs,10.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_roofs_p20,Introduce green roofs,20.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+green_roofs_p20,Introduce green roofs,20.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+green_roofs_p20,Introduce green roofs,20.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_roofs_p20,Introduce green roofs,20.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_roofs_p20,Introduce green roofs,20.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+tree_coverage_p5,Increase tree coverage,5.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+tree_coverage_p5,Increase tree coverage,5.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+tree_coverage_p5,Increase tree coverage,5.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+tree_coverage_p5,Increase tree coverage,5.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+tree_coverage_p5,Increase tree coverage,5.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+tree_coverage_p10,Increase tree coverage,10.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+tree_coverage_p10,Increase tree coverage,10.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+tree_coverage_p10,Increase tree coverage,10.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+tree_coverage_p10,Increase tree coverage,10.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+tree_coverage_p10,Increase tree coverage,10.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+tree_coverage_p20,Increase tree coverage,20.0,1,Built-up,308196,277.376400,48.598555,308196,277.376400,48.598555,0.000000,0.000000
+tree_coverage_p20,Increase tree coverage,20.0,2,Vegetation,139969,125.972100,22.071316,139969,125.972100,22.071316,0.000000,0.000000
+tree_coverage_p20,Increase tree coverage,20.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+tree_coverage_p20,Increase tree coverage,20.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+tree_coverage_p20,Increase tree coverage,20.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_corridors_p5,Create urban green corridors,5.0,1,Built-up,308196,277.376400,48.598555,306399,275.759100,48.315191,-1.617300,-0.283364
+green_corridors_p5,Create urban green corridors,5.0,2,Vegetation,139969,125.972100,22.071316,141766,127.589400,22.354679,1.617300,0.283364
+green_corridors_p5,Create urban green corridors,5.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_corridors_p5,Create urban green corridors,5.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_corridors_p5,Create urban green corridors,5.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_corridors_p10,Create urban green corridors,10.0,1,Built-up,308196,277.376400,48.598555,304602,274.141800,48.031828,-3.234600,-0.566728
+green_corridors_p10,Create urban green corridors,10.0,2,Vegetation,139969,125.972100,22.071316,143563,129.206700,22.638043,3.234600,0.566728
+green_corridors_p10,Create urban green corridors,10.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_corridors_p10,Create urban green corridors,10.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_corridors_p10,Create urban green corridors,10.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000
+green_corridors_p20,Create urban green corridors,20.0,1,Built-up,308196,277.376400,48.598555,301009,270.908100,47.465258,-6.468300,-1.133298
+green_corridors_p20,Create urban green corridors,20.0,2,Vegetation,139969,125.972100,22.071316,147156,132.440400,23.204613,6.468300,1.133298
+green_corridors_p20,Create urban green corridors,20.0,3,Water,5974,5.376600,0.942023,5974,5.376600,0.942023,0.000000,0.000000
+green_corridors_p20,Create urban green corridors,20.0,4,Bare land,99168,89.251200,15.637521,99168,89.251200,15.637521,0.000000,0.000000
+green_corridors_p20,Create urban green corridors,20.0,5,Agricultural land,80860,72.774000,12.750585,80860,72.774000,12.750585,0.000000,0.000000

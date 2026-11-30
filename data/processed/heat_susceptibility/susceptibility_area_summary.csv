@@ -1,0 +1,6 @@
+class_id,susceptibility_class,pixel_count,area_km2,percent_of_assessed_area,percent_of_ghmc_polygon_area
+1,Very Low,21133,19.019700,3.3324,3.1206
+2,Low,111781,100.602900,17.6264,16.5063
+3,Moderate,293017,263.715300,46.2050,43.2687
+4,High,188453,169.607700,29.7166,27.8281
+5,Very High,19783,17.804700,3.1195,2.9213
