@@ -13,7 +13,11 @@ class Settings:
     project_root: Path
     data_dir: Path
     api_prefix: str = "/api/v1"
-    cors_origins: tuple[str, ...] = ("http://localhost:3000", "http://127.0.0.1:3000")
+    cors_origins: tuple[str, ...] = (
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    "https://greensheild-1.vercel.app",
+)
     max_raster_pixels: int = 4_000_000
     api_host: str = "127.0.0.1"
     api_port: int = 8000
