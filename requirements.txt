@@ -1,7 +1,7 @@
 # Python 3.12 geospatial runtime. Pins keep the preprocessing environment repeatable.
 numpy==2.2.6
 rasterio==1.4.3
-geopandas==1.1.1
+geopandas==1.1.2
 shapely==2.1.1
 pyproj==3.7.2
 matplotlib==3.10.3

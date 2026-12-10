@@ -4,6 +4,7 @@ const createJestConfig = nextJest({ dir: "./" });
 
 export default createJestConfig({
   clearMocks: true,
+  testPathIgnorePatterns: ["<rootDir>/e2e/"],
   moduleNameMapper: {
     "^@/(.*)$": "<rootDir>/$1",
   },

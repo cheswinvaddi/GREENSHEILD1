@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 import unittest
+from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
@@ -110,6 +111,36 @@ class PostGISIntegrationTests(unittest.TestCase):
                 text("SELECT DISTINCT ST_SRID(geometry) FROM wards")
             ).scalars().all()
             self.assertEqual(srids, [4326])
+
+    def test_database_transaction_rolls_back_uncommitted_changes(self) -> None:
+        source = "phase14-transaction-rollback"
+        with self.assertRaisesRegex(RuntimeError, "force isolated transaction rollback"):
+            with self.session_factory.begin() as session:
+                session.add(
+                    SatelliteAcquisition(
+                        acquisition_date=date(2099, 1, 1),
+                        satellite_name="Phase 14 test",
+                        sensor_name="rollback check",
+                        data_source=source,
+                    )
+                )
+                session.flush()
+                self.assertIsNotNone(
+                    session.scalar(
+                        select(SatelliteAcquisition.id).where(
+                            SatelliteAcquisition.data_source == source
+                        )
+                    )
+                )
+                raise RuntimeError("force isolated transaction rollback")
+
+        with self.session_factory() as session:
+            rolled_back = session.scalar(
+                select(SatelliteAcquisition.id).where(
+                    SatelliteAcquisition.data_source == source
+                )
+            )
+        self.assertIsNone(rolled_back)
 
     def test_ingestion_is_idempotent_and_preserves_partial_coverage(self) -> None:
         with self.session_factory() as session, session.begin():

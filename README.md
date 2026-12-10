@@ -93,7 +93,7 @@ local planning decisions.
 | API | FastAPI, Pydantic, Uvicorn, HTTPX |
 | Machine learning | scikit-learn Random Forest |
 | Database | PostgreSQL, PostGIS, SQLAlchemy 2, GeoAlchemy2, Alembic, Psycopg 3 |
-| Testing | Python `unittest`, FastAPI test client, Jest, Testing Library, TypeScript, ESLint |
+| Testing | Python `unittest`, FastAPI test client, Jest, Testing Library, Playwright, TypeScript, ESLint |
 
 OpenCV and XGBoost were included in early technology planning but are **not
 required by the current implemented workflows**. The Phase 5 land-cover model
@@ -348,13 +348,15 @@ GeoTIFF downloads. See
 │   ├── components/          Shared UI, maps, and charts
 │   ├── hooks/               API state hooks
 │   ├── lib/                 API client, exports, and formatting helpers
-│   └── types/               API response types
+│   ├── types/               API response types
+│   ├── e2e/                 Playwright full-system browser workflows
+│   └── playwright.config.ts Isolated local API/frontend test servers
 ├── scripts/
 │   ├── download_data/       Data acquisition utilities
 │   ├── preprocessing/       Satellite extraction, validation, and processing
 │   ├── analysis/            Heat, susceptibility, recommendation, and scenario workflows
 │   └── ml/                  Land-cover feature preparation, training, and evaluation
-├── tests/                   Python analysis, ingestion, and backend API tests
+├── tests/                   Python analysis, ingestion, API, and data integration tests
 ├── .env.example             Placeholder environment configuration
 ├── .gitignore               Secrets, environments, and large local data exclusions
 └── requirements.txt         Python dependencies
@@ -504,6 +506,14 @@ The backend must allow the frontend's origin in `GREENSHIELD_CORS_ORIGINS`.
 
 ## 18. Testing
 
+**Phase 14 status: validated.** The current local-data run passed 64 Python
+tests (including isolated PostGIS), 35 Jest tests, and 6 Playwright workflows.
+TypeScript, ESLint, and the production build also passed. Python and npm
+dependency audits found no known vulnerabilities after the GeoPandas patch
+update. The detailed test environment, coverage,
+observations, and limitations
+are recorded in [`docs/INTEGRATION_TEST_REPORT.md`](docs/INTEGRATION_TEST_REPORT.md).
+
 From the project root, run the Python suite:
 
 ```bash
@@ -518,11 +528,20 @@ project data.
 From `frontend/`, run:
 
 ```bash
-npm test -- --runInBand
+npm test
 npx tsc --noEmit
 npm run lint
 npm run build
+npx playwright install chromium  # first run only
+npm run test:e2e
 ```
+
+The Playwright configuration starts local API and frontend servers on dedicated
+ports and clears `DATABASE_URL` for the API process. E2E and scientific-output
+tests require the ignored local processed products; PostGIS tests require an
+isolated test database with PostGIS and `GREENSHIELD_TEST_DATABASE_URL`
+configured. Those tests report an explicit skip reason when their local
+prerequisites are absent.
 
 ## 19. Screenshots
 
